@@ -14,3 +14,12 @@ Re-digitizing from the PDF (optional, needs poppler-utils, scipy, pillow):
 The pixel calibrations are hard-coded for the crops made by crop_figures.py at 300 dpi.
 data.py holds the numbers I read off; marker precision is about +/-0.1 meV, and no error bars were digitized.
 Note: Fig. 5c slopes are labelled meV/K in the paper but are micro-eV/K.
+
+## Figures
+
+![Fig A: Absorption methods](out/figA_abs_methods.png)
+![Fig B: PL methods](out/figB_pl_methods.png)
+![Fig C: Absorption vs PL](out/figC_abs_vs_pl.png)
+![Fig D: Thin film vs single crystal](out/figD_tf_sc.png)
+![Fig E: Fig 5 reproduction](out/figE_fig5_repro.png)
+![Fig F: Degeneracy](out/figF_degeneracy.png)
